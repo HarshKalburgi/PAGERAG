@@ -1,0 +1,15 @@
+# Core PageRAG currently uses only the Python standard library.
+
+# Optional document parsing
+pypdf>=4.0.0
+
+# Optional API interface
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Optional embedding providers
+openai>=1.0.0
+sentence-transformers>=3.0.0
+
+# Test tooling
+pytest>=8.0.0
